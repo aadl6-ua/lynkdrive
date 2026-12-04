@@ -242,7 +242,7 @@ BASE_URL=http://localhost:3000/api ./scripts/smoke_bookings.sh
 
 ## Licencia
 
-Todavía no se ha elegido una licencia open source, así que todos los derechos están reservados por el autor. El código se publica con fines académicos y de portfolio; para reutilizarlo, contacta con el autor.
+Publicado bajo la [licencia MIT](../LICENSE).
 
 ## Autor
 

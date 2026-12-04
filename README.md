@@ -647,7 +647,7 @@ The payments smoke test works in both modes: real Stripe (with `STRIPE_SECRET_KE
 
 ## License
 
-No open-source license has been chosen yet, so all rights are reserved by the author. The code is published for portfolio and academic purposes; contact the author if you want to reuse it.
+Released under the [MIT License](LICENSE).
 
 ## Author
 
